@@ -10,7 +10,7 @@
   },
   "devDependencies": {
     "@types/three": "^0.185.1",
-    "typescript": "^5.6.0",
+    "typescript": "^7.1.2",
     "vite": "^6.0.0"
   },
   "dependencies": {
